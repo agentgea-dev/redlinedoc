@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+.span-added {
+  @apply bg-green-100 text-green-800 rounded px-0.5;
+}
+.span-removed {
+  @apply bg-red-100 text-red-800 line-through rounded px-0.5;
+}
